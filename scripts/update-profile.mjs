@@ -27,7 +27,7 @@ const registry = {
     lines: ['A subscription-aware router that sends each', 'coding task to a capable, cheaper model.'] },
   'liquid-glass-react': { accent: c.blue, art: artGlass,
     lines: ['Apple-style glass that bends what is', 'behind it. No WebGL.'] },
-  'wearable5.0': { accent: c.cyan, art: artWave,
+  'wearable5.0': { accent: c.cyan, art: artWearable,
     lines: ['A reverse-engineered protocol library for', 'the WHOOP 5.0 / MG band.'] },
   'ESP32-BlueJammer': { accent: c.green, art: artBoard,
     lines: ['Open-hardware 2.4 GHz carrier board with', 'KiCad, Gerbers, BOM/CPL and a printable case.'] },
@@ -37,8 +37,8 @@ const registry = {
     lines: ['Investigate, implement, review and verify', 'workflows for OpenAI Codex.'] },
   AIRL: { accent: c.purple, art: artAirl,
     lines: ['A draft licence: sell software freely, but', 'share the model if you train on the code.'] },
-  'riemann-xi-zero-detection': { accent: c.blue, art: artPaper,
-    lines: ['Exact zero-detection theorems for the', 'Riemann xi function, with proofs in Lean.'] },
+  'riemann-xi-zero-detection': { accent: c.blue, art: () => artPaper(false),
+    lines: ['Exact zero-detection theorems for the', 'Riemann xi function. A preprint.'] },
   'fhe-quadratic-ckks': { accent: c.green, art: artPaper,
     lines: ['A compiler pass for cheaper encrypted', 'inference, with proofs checked in Lean.'] },
 };
@@ -203,15 +203,13 @@ function artGlass() {
     + path('M181 38A34 34 0 0 1 200 24', c.text, 3);
 }
 
-function artWave() {
-  let out = '';
-  for (let i = 0; i < 46; i += 1) {
-    const second = (i > 13 && i < 27) || i > 37;
-    const edge = [0, 13, 14, 26, 27, 37, 38, 45].includes(i) ? 0.35 : 1;
-    const h = (12 + 50 * Math.abs(Math.sin(i * 1.7) * Math.cos(i * 0.45))) * edge;
-    out += rect(48 + i * 7.1, (56 - h / 2).toFixed(1), 4, h.toFixed(1), second ? c.cyan : c.purple, 2);
+function artWearable() {
+  // A pulse, decoded into bytes.
+  let bytes = '';
+  for (let i = 0; i < 24; i += 1) {
+    bytes += rect(250 + (i % 8) * 16, 30 + Math.floor(i / 8) * 19, 12, 14, [c.cyan, c.line, c.blue, c.line, c.line, c.green, c.line][(i * 5) % 7], 2);
   }
-  return out;
+  return path('M40 56H92l10-14 12 14h14l12-36 16 66 12-30h52', c.cyan, 2.5) + bytes;
 }
 
 function artBoard() {
@@ -253,14 +251,15 @@ function artAirl() {
     + [[286, 40], [286, 72], [318, 28], [318, 56], [318, 84], [350, 56]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="5.5" fill="${c.purple}"/>`).join('');
 }
 
-function artPaper() {
-  // A manuscript page with formula lines and a verified mark.
+function artPaper(verified = true) {
+  // A manuscript page; the check mark is only for fully machine-checked proofs.
   const page = rect(150, 18, 120, 80, c.bg, 4, `stroke="${c.soft}" stroke-width="1.5"`);
   let lines = '';
   const w = [60, 92, 74, 88, 50];
   for (let i = 0; i < 5; i += 1) lines += rect(164, 32 + i * 13, w[i], 4, i === 0 ? c.blue : c.line, 2);
-  return page + lines + `<circle cx="150" cy="86" r="15" fill="${c.bg}" stroke="${c.green}" stroke-width="2"/>`
-    + path('M143 86l5 5 9-11', c.green, 2.5)
+  const mark = `<circle cx="150" cy="86" r="15" fill="${c.bg}" stroke="${c.green}" stroke-width="2"/>`
+    + path('M143 86l5 5 9-11', c.green, 2.5);
+  return page + lines + (verified ? mark : '')
     + path('M286 40h8M286 56h8M286 72h8', c.dim, 2);
 }
 

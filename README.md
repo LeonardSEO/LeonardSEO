@@ -19,7 +19,7 @@ I'm an AI engineer in the Netherlands and the founder of [VEPANDO](https://vepan
 <a href="https://github.com/LeonardSEO/ESP32-BlueJammer"><img src="./assets/project-esp32-bluejammer.svg" width="410" alt="ESP32-BlueJammer: Open-hardware 2.4 GHz carrier board with KiCad, Gerbers, BOM/CPL and a printable case."></a>
 <a href="https://github.com/LeonardSEO/performance-engineering"><img src="./assets/project-performance-engineering.svg" width="410" alt="performance-engineering: Skills that make coding agents measure a bottleneck before and after the fix."></a>
 <a href="https://github.com/LeonardSEO/pstack-for-codex"><img src="./assets/project-pstack-for-codex.svg" width="410" alt="pstack-for-codex: Investigate, implement, review and verify workflows for OpenAI Codex."></a>
-<a href="https://github.com/LeonardSEO/riemann-xi-zero-detection"><img src="./assets/project-riemann-xi-zero-detection.svg" width="410" alt="riemann-xi-zero-detection: Exact zero-detection theorems for the Riemann xi function, with proofs in Lean."></a>
+<a href="https://github.com/LeonardSEO/riemann-xi-zero-detection"><img src="./assets/project-riemann-xi-zero-detection.svg" width="410" alt="riemann-xi-zero-detection: Exact zero-detection theorems for the Riemann xi function. A preprint."></a>
 </p>
 
 ## Research

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="220" viewBox="0 0 420 220" role="img" aria-label="Contributions per week over the last 26 weeks. Busiest week: 257.">
+<title>Contributions per week over the last 26 weeks. Busiest week: 257.</title>
+<defs><clipPath id="panel"><rect width="420" height="220" rx="10"/></clipPath></defs>
+
+<g clip-path="url(#panel)"><rect x="0" y="0" width="420" height="220" rx="0" fill="#1a1b27" />
+<text x="24" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#c0caf5" text-anchor="start">Contributions per week</text>
+<rect x="24.0" y="175.0" width="11.3" height="3.0" rx="2" fill="#7aa2f7" />
+<rect x="38.3" y="175.0" width="11.3" height="3.0" rx="2" fill="#7aa2f7" /><text x="38.3" y="201" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9aa5ce" text-anchor="start">Jul</text>
+<rect x="52.6" y="173.1" width="11.3" height="4.9" rx="2" fill="#7aa2f7" />
+<rect x="66.9" y="171.5" width="11.3" height="6.5" rx="2" fill="#7aa2f7" />
+<rect x="81.2" y="175.0" width="11.3" height="3.0" rx="2" fill="#7aa2f7" />
+<rect x="95.5" y="173.5" width="11.3" height="4.5" rx="2" fill="#7aa2f7" /><text x="95.5" y="201" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9aa5ce" text-anchor="start">Aug</text>
+<rect x="109.8" y="175.0" width="11.3" height="3.0" rx="2" fill="#7aa2f7" />
+<rect x="124.2" y="167.9" width="11.3" height="10.1" rx="2" fill="#7aa2f7" />
+<rect x="138.5" y="97.5" width="11.3" height="80.5" rx="2" fill="#7aa2f7" />
+<rect x="152.8" y="158.6" width="11.3" height="19.4" rx="2" fill="#7aa2f7" />
+<rect x="167.1" y="157.0" width="11.3" height="21.0" rx="2" fill="#7aa2f7" /><text x="167.1" y="201" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9aa5ce" text-anchor="start">Sep</text>
+<rect x="181.4" y="157.8" width="11.3" height="20.2" rx="2" fill="#7aa2f7" />
+<rect x="195.7" y="74.0" width="11.3" height="104.0" rx="2" fill="#7dcfff" />
+<rect x="210.0" y="165.9" width="11.3" height="12.1" rx="2" fill="#7aa2f7" />
+<rect x="224.3" y="162.2" width="11.3" height="15.8" rx="2" fill="#7aa2f7" /><text x="224.3" y="201" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9aa5ce" text-anchor="start">Oct</text>
+<rect x="238.6" y="162.6" width="11.3" height="15.4" rx="2" fill="#7aa2f7" />
+<rect x="252.9" y="136.3" width="11.3" height="41.7" rx="2" fill="#7aa2f7" />
+<rect x="267.2" y="142.0" width="11.3" height="36.0" rx="2" fill="#7aa2f7" />
+<rect x="281.5" y="163.0" width="11.3" height="15.0" rx="2" fill="#7aa2f7" /><text x="281.5" y="201" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9aa5ce" text-anchor="start">Nov</text>
+<rect x="295.8" y="163.4" width="11.3" height="14.6" rx="2" fill="#7aa2f7" />
+<rect x="310.2" y="133.5" width="11.3" height="44.5" rx="2" fill="#7aa2f7" />
+<rect x="324.5" y="147.6" width="11.3" height="30.4" rx="2" fill="#7aa2f7" />
+<rect x="338.8" y="144.4" width="11.3" height="33.6" rx="2" fill="#7aa2f7" />
+<rect x="353.1" y="163.4" width="11.3" height="14.6" rx="2" fill="#7aa2f7" /><text x="353.1" y="201" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9aa5ce" text-anchor="start">Dec</text>
+<rect x="367.4" y="159.8" width="11.3" height="18.2" rx="2" fill="#7aa2f7" />
+<rect x="381.7" y="157.8" width="11.3" height="20.2" rx="2" fill="#7aa2f7" />
+<text x="201.3" y="66" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#7dcfff" text-anchor="middle">257</text></g>
+<rect x="0.5" y="0.5" width="419" height="219" rx="9.5" fill="none" stroke="#2f344d"/>
+</svg>

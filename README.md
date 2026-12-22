@@ -1,56 +1,65 @@
+<!-- Generated from README.template.md by scripts/update-profile.mjs. Edit the template, not README.md. -->
 
+<p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/ascii-hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/ascii-hero-light.svg">
-  <img alt="ASCII portrait of Leonard van Hemert" src="./assets/ascii-hero-light.svg" width="100%">
+  <source media="(max-width: 600px)" srcset="./assets/header-mobile.svg">
+  <img src="./assets/header.svg" width="100%" alt="Leonard van Hemert. AI engineer, software developer, open source.">
 </picture>
+</p>
 
-# Leonard van Hemert
+I'm an AI engineer in the Netherlands and the founder of [VEPANDO](https://vepando.com). I build developer tools for people who work with coding agents, and I care most about whether the result can be checked. On the side I write apps, reverse-engineer hardware and publish mathematics.
 
-AI Engineer and founder of [VEPANDO](https://vepando.com).
+**[Website](https://vepando.com)** · **[Portfolio](https://leonardseo.github.io/)** · **[LinkedIn](https://www.linkedin.com/in/leonard-van-hemert/)**
 
-I build software, AI agents, and developer tools. My interests lie in agentic systems, AI-assisted software engineering, developer infrastructure, and applied AI.
+## Featured projects
 
-I work across the stack, from application architecture and API integrations to deployment, automation, and self-hosted infrastructure.
+<p align="center">
+<a href="https://github.com/LeonardSEO/liquid-glass-react"><img src="./assets/project-liquid-glass-react.svg" width="410" alt="liquid-glass-react: Apple-style glass that bends what is behind it. No WebGL."></a>
+<a href="https://github.com/LeonardSEO/wearable5.0"><img src="./assets/project-wearable5.0.svg" width="410" alt="wearable5.0: A reverse-engineered protocol library for the WHOOP 5.0 / MG band."></a>
+<a href="https://github.com/LeonardSEO/ESP32-BlueJammer"><img src="./assets/project-esp32-bluejammer.svg" width="410" alt="ESP32-BlueJammer: Open-hardware 2.4 GHz carrier board with KiCad, Gerbers, BOM/CPL and a printable case."></a>
+<a href="https://github.com/LeonardSEO/performance-engineering"><img src="./assets/project-performance-engineering.svg" width="410" alt="performance-engineering: Skills that make coding agents measure a bottleneck before and after the fix."></a>
+<a href="https://github.com/LeonardSEO/pstack-for-codex"><img src="./assets/project-pstack-for-codex.svg" width="410" alt="pstack-for-codex: Investigate, implement, review and verify workflows for OpenAI Codex."></a>
+<a href="https://github.com/LeonardSEO/riemann-xi-zero-detection"><img src="./assets/project-riemann-xi-zero-detection.svg" width="410" alt="riemann-xi-zero-detection: Exact zero-detection theorems for the Riemann xi function, with proofs in Lean."></a>
+</p>
 
-## Engineering interests
+## Research
 
-- Agentic systems, tool calling, and MCP
-- AI-assisted software engineering
-- Developer tooling and agent skills
-- LLM integration and inference
-- Application architecture and performance
-- Self-hosted infrastructure and automation
-- Reproducible computational research
+- [**Quadratic scores for CKKS**](https://github.com/LeonardSEO/fhe-quadratic-ckks) makes encrypted inference cheaper without changing the score. The proofs are checked in Lean. [Paper and data](https://doi.org/10.5281/zenodo.23474352)
 
-## Stack
+## Tech stack
 
-**Languages:** TypeScript, Python, Swift  
-**Application development:** React, Next.js, Node.js  
-**AI engineering:** Claude Code, Codex, MCP, LLM APIs  
-**Infrastructure:** Docker, Linux, GitHub Actions, n8n  
+| Area | Tools |
+|:--|:--|
+| **Languages** | <img src="https://skillicons.dev/icons?i=ts,js,python,swift&theme=dark" height="40" alt="TypeScript, JavaScript, Python, Swift"> |
+| **Apps** | <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,vite&theme=dark" height="40" alt="React, Next.js, Node.js, Vite"> |
+| **Infrastructure** | <img src="https://skillicons.dev/icons?i=docker,linux,githubactions&theme=dark" height="40" alt="Docker, Linux, GitHub Actions"> |
+| **AI** | Claude Code, Codex, MCP, agent skills, LLM APIs |
 
-## Selected projects
+## Latest releases
 
-<!-- PINNED-REPOS:START -->
-_Automatically synced with the repositories pinned on my GitHub profile._
+| Project | Version | Released |
+|:--|:--|:--|
+| [arrakit](https://github.com/LeonardSEO/arrakit) | [v0.4.0](https://github.com/LeonardSEO/arrakit/releases/tag/v0.4.0) | 21 Dec 2026 |
+| [ux-clarity](https://github.com/LeonardSEO/ux-clarity) | [v1.1.0](https://github.com/LeonardSEO/ux-clarity/releases/tag/v1.1.0) | 14 Dec 2026 |
+| [performance-engineering](https://github.com/LeonardSEO/performance-engineering) | [v1.0.0](https://github.com/LeonardSEO/performance-engineering/releases/tag/v1.0.0) | 14 Dec 2026 |
+| [pstack-for-codex](https://github.com/LeonardSEO/pstack-for-codex) | [v0.15.51](https://github.com/LeonardSEO/pstack-for-codex/releases/tag/v0.15.51) | 4 Dec 2026 |
+| [liquid-glass-react](https://github.com/LeonardSEO/liquid-glass-react) | [v1.3.0](https://github.com/LeonardSEO/liquid-glass-react/releases/tag/v1.3.0) | 13 Nov 2026 |
 
-| Repository | Description |
-|---|---|
-| [`liquid-glass-react`](https://github.com/LeonardSEO/liquid-glass-react) | Real Apple-style "Liquid Glass" edge refraction for React/Next.js using a single SVG feDisplacementMap filter \| no WebGL, no canvas rendering, ~5KB |
-| [`wearable5.0`](https://github.com/LeonardSEO/wearable5.0) | Open, tested protocol library for the WHOOP 5.0 / MG band: schema, Python and Swift decoders, and reverse-engineering findings. |
-| [`ESP32-BlueJammer`](https://github.com/LeonardSEO/ESP32-BlueJammer) | Open-hardware 2.4 GHz jammer carrier for the ESP32-BlueJammer. Two nRF24L01+ sockets on separate SPI buses, ESP32-32U passthrough, OLED and controls. Fabrication-ready KiCad, Gerbers, BOM/CPL and a printable case. |
-| [`performance-engineering`](https://github.com/LeonardSEO/performance-engineering) | Performance engineering for Codex and Claude Code. 12 skills and advisory hooks for measuring bottlenecks and verifying speedups across web, React and React Native. |
-| [`pstack-for-codex`](https://github.com/LeonardSEO/pstack-for-codex) | Engineering workflows for OpenAI Codex: agent skills for debugging, architecture, code review and verification. Adapted from pstack with daily upstream sync. |
-| [`riemann-xi-zero-detection`](https://github.com/LeonardSEO/riemann-xi-zero-detection) | Exact zero-detection and compact arithmetic realization theorems for the Riemann xi function; standalone preprint and finite reproducibility materials. RH unresolved. |
-<!-- PINNED-REPOS:END -->
+## GitHub activity
 
-## Current work
+<p align="center">
+<img src="./assets/statistics.svg" width="410" alt="GitHub statistics">
+<img src="./assets/languages.svg" width="410" alt="Main language by number of repositories">
+<img src="./assets/streak.svg" width="410" alt="Contribution streak">
+</p>
 
-Building AI-native applications and improving the reliability of agent-assisted software development.
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/activity-mobile.svg">
+  <img src="./assets/activity.svg" width="100%" alt="Contributions per week">
+</picture>
+</p>
 
-Interested in how autonomous agents interact with codebases, external tools, and production environments, particularly around context management, execution reliability, and verification.
+## Get in touch
 
-## Elsewhere
-
-[Website](https://vepando.com) · [Portfolio](https://leonardseo.github.io/) · [LinkedIn](https://www.linkedin.com/in/leonard-van-hemert/)
+Found a bug or have an idea? Open an issue on the project. For work, reach me through [VEPANDO](https://vepando.com) or [LinkedIn](https://www.linkedin.com/in/leonard-van-hemert/).

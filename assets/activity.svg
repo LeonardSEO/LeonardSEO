@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="220" viewBox="0 0 860 220" role="img" aria-label="Contributions per week over the last 53 weeks. Busiest week: 257.">
+<title>Contributions per week over the last 53 weeks. Busiest week: 257.</title>
+<defs><clipPath id="panel"><rect width="860" height="220" rx="10"/></clipPath></defs>
+
+<g clip-path="url(#panel)"><rect x="0" y="0" width="860" height="220" rx="0" fill="#1a1b27" />
+<text x="24" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#c0caf5" text-anchor="start">Contributions per week</text>
+<rect x="24.0" y="174.8" width="12.3" height="3.2" rx="2" fill="#7aa2f7" />
+<rect x="39.3" y="174.8" width="12.3" height="3.2" rx="2" fill="#7aa2f7" />
+<rect x="54.6" y="175.0" width="12.3" height="3.0" rx="2" fill="#7aa2f7" /><text x="54.6" y="201" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9aa5ce" text-anchor="start">Jan</text>
+<rect x="70.0" y="176.5" width="12.3" height="1.5" rx="2" fill="#2f344d" />
+<rect x="85.3" y="175.0" width="12.3" height="3.0" rx="2" fill="#7aa2f7" />
+<rect x="100.6" y="176.5" width="12.3" height="1.5" rx="2" fill="#2f344d" />
+<rect x="115.9" y="176.5" width="12.3" height="1.5" rx="2" fill="#2f344d" /><text x="115.9" y="201" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9aa5ce" text-anchor="start">Feb</text>
+<rect x="131.2" y="175.0" width="12.3" height="3.0" rx="2" fill="#7aa2f7" />
+<rect x="146.6" y="175.0" width="12.3" height="3.0" rx="2" fill="#7aa2f7" />
+<rect x="161.9" y="175.0" width="12.3" height="3.0" rx="2" fill="#7aa2f7" />
+<rect x="177.2" y="176.5" width="12.3" height="1.5" rx="2" fill="#2f344d" /><text x="177.2" y="201" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9aa5ce" text-anchor="start">Mar</text>
+<rect x="192.5" y="175.0" width="12.3" height="3.0" rx="2" fill="#7aa2f7" />
+<rect x="207.8" y="176.5" width="12.3" height="1.5" rx="2" fill="#2f344d" />
+<rect x="223.2" y="171.5" width="12.3" height="6.5" rx="2" fill="#7aa2f7" />
+<rect x="238.5" y="174.8" width="12.3" height="3.2" rx="2" fill="#7aa2f7" />
+<rect x="253.8" y="176.5" width="12.3" height="1.5" rx="2" fill="#2f344d" /><text x="253.8" y="201" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9aa5ce" text-anchor="start">Apr</text>
+<rect x="269.1" y="176.5" width="12.3" height="1.5" rx="2" fill="#2f344d" />
+<rect x="284.5" y="176.5" width="12.3" height="1.5" rx="2" fill="#2f344d" />
+<rect x="299.8" y="176.5" width="12.3" height="1.5" rx="2" fill="#2f344d" />
+<rect x="315.1" y="176.5" width="12.3" height="1.5" rx="2" fill="#2f344d" /><text x="315.1" y="201" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9aa5ce" text-anchor="start">May</text>
+<rect x="330.4" y="176.5" width="12.3" height="1.5" rx="2" fill="#2f344d" />
+<rect x="345.7" y="176.5" width="12.3" height="1.5" rx="2" fill="#2f344d" />
+<rect x="361.1" y="175.0" width="12.3" height="3.0" rx="2" fill="#7aa2f7" />
+<rect x="376.4" y="176.5" width="12.3" height="1.5" rx="2" fill="#2f344d" />
+<rect x="391.7" y="174.8" width="12.3" height="3.2" rx="2" fill="#7aa2f7" /><text x="391.7" y="201" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9aa5ce" text-anchor="start">Jun</text>
+<rect x="407.0" y="176.5" width="12.3" height="1.5" rx="2" fill="#2f344d" />
+<rect x="422.3" y="176.5" width="12.3" height="1.5" rx="2" fill="#2f344d" />
+<rect x="437.7" y="175.0" width="12.3" height="3.0" rx="2" fill="#7aa2f7" />
+<rect x="453.0" y="175.0" width="12.3" height="3.0" rx="2" fill="#7aa2f7" /><text x="453.0" y="201" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9aa5ce" text-anchor="start">Jul</text>
+<rect x="468.3" y="173.1" width="12.3" height="4.9" rx="2" fill="#7aa2f7" />
+<rect x="483.6" y="171.5" width="12.3" height="6.5" rx="2" fill="#7aa2f7" />
+<rect x="498.9" y="175.0" width="12.3" height="3.0" rx="2" fill="#7aa2f7" />
+<rect x="514.3" y="173.5" width="12.3" height="4.5" rx="2" fill="#7aa2f7" /><text x="514.3" y="201" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9aa5ce" text-anchor="start">Aug</text>
+<rect x="529.6" y="175.0" width="12.3" height="3.0" rx="2" fill="#7aa2f7" />
+<rect x="544.9" y="167.9" width="12.3" height="10.1" rx="2" fill="#7aa2f7" />
+<rect x="560.2" y="97.5" width="12.3" height="80.5" rx="2" fill="#7aa2f7" />
+<rect x="575.5" y="158.6" width="12.3" height="19.4" rx="2" fill="#7aa2f7" />
+<rect x="590.9" y="157.0" width="12.3" height="21.0" rx="2" fill="#7aa2f7" /><text x="590.9" y="201" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9aa5ce" text-anchor="start">Sep</text>
+<rect x="606.2" y="157.8" width="12.3" height="20.2" rx="2" fill="#7aa2f7" />
+<rect x="621.5" y="74.0" width="12.3" height="104.0" rx="2" fill="#7dcfff" />
+<rect x="636.8" y="165.9" width="12.3" height="12.1" rx="2" fill="#7aa2f7" />
+<rect x="652.2" y="162.2" width="12.3" height="15.8" rx="2" fill="#7aa2f7" /><text x="652.2" y="201" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9aa5ce" text-anchor="start">Oct</text>
+<rect x="667.5" y="162.6" width="12.3" height="15.4" rx="2" fill="#7aa2f7" />
+<rect x="682.8" y="136.3" width="12.3" height="41.7" rx="2" fill="#7aa2f7" />
+<rect x="698.1" y="142.0" width="12.3" height="36.0" rx="2" fill="#7aa2f7" />
+<rect x="713.4" y="163.0" width="12.3" height="15.0" rx="2" fill="#7aa2f7" /><text x="713.4" y="201" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9aa5ce" text-anchor="start">Nov</text>
+<rect x="728.8" y="163.4" width="12.3" height="14.6" rx="2" fill="#7aa2f7" />
+<rect x="744.1" y="133.5" width="12.3" height="44.5" rx="2" fill="#7aa2f7" />
+<rect x="759.4" y="147.6" width="12.3" height="30.4" rx="2" fill="#7aa2f7" />
+<rect x="774.7" y="144.4" width="12.3" height="33.6" rx="2" fill="#7aa2f7" />
+<rect x="790.0" y="163.4" width="12.3" height="14.6" rx="2" fill="#7aa2f7" /><text x="790.0" y="201" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9aa5ce" text-anchor="start">Dec</text>
+<rect x="805.4" y="159.8" width="12.3" height="18.2" rx="2" fill="#7aa2f7" />
+<rect x="820.7" y="157.8" width="12.3" height="20.2" rx="2" fill="#7aa2f7" />
+<text x="627.7" y="66" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#7dcfff" text-anchor="middle">257</text></g>
+<rect x="0.5" y="0.5" width="859" height="219" rx="9.5" fill="none" stroke="#2f344d"/>
+</svg>

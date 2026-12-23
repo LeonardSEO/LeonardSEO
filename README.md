@@ -39,11 +39,11 @@ I'm an AI engineer in the Netherlands and the founder of [VEPANDO](https://vepan
 
 | Project | Version | Released |
 |:--|:--|:--|
+| [liquid-glass-react](https://github.com/LeonardSEO/liquid-glass-react) | [v1.4.0](https://github.com/LeonardSEO/liquid-glass-react/releases/tag/v1.4.0) | 23 Dec 2026 |
 | [arrakit](https://github.com/LeonardSEO/arrakit) | [v0.4.0](https://github.com/LeonardSEO/arrakit/releases/tag/v0.4.0) | 21 Dec 2026 |
 | [ux-clarity](https://github.com/LeonardSEO/ux-clarity) | [v1.1.0](https://github.com/LeonardSEO/ux-clarity/releases/tag/v1.1.0) | 14 Dec 2026 |
 | [performance-engineering](https://github.com/LeonardSEO/performance-engineering) | [v1.0.0](https://github.com/LeonardSEO/performance-engineering/releases/tag/v1.0.0) | 14 Dec 2026 |
 | [pstack-for-codex](https://github.com/LeonardSEO/pstack-for-codex) | [v0.15.51](https://github.com/LeonardSEO/pstack-for-codex/releases/tag/v0.15.51) | 4 Dec 2026 |
-| [liquid-glass-react](https://github.com/LeonardSEO/liquid-glass-react) | [v1.3.0](https://github.com/LeonardSEO/liquid-glass-react/releases/tag/v1.3.0) | 13 Nov 2026 |
 
 ## GitHub activity
 

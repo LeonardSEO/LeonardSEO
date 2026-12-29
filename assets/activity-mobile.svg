@@ -29,7 +29,7 @@
 <rect x="338.8" y="163.4" width="11.3" height="14.6" rx="2" fill="#7aa2f7" /><text x="338.8" y="201" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#9aa5ce" text-anchor="start">Dec</text>
 <rect x="353.1" y="159.8" width="11.3" height="18.2" rx="2" fill="#7aa2f7" />
 <rect x="367.4" y="134.7" width="11.3" height="43.3" rx="2" fill="#7aa2f7" />
-<rect x="381.7" y="154.9" width="11.3" height="23.1" rx="2" fill="#7aa2f7" />
+<rect x="381.7" y="131.5" width="11.3" height="46.5" rx="2" fill="#7aa2f7" />
 <text x="187.0" y="66" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#7dcfff" text-anchor="middle">257</text></g>
 <rect x="0.5" y="0.5" width="419" height="219" rx="9.5" fill="none" stroke="#2f344d"/>
 </svg>

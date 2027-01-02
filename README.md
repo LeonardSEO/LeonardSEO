@@ -39,11 +39,11 @@ I'm an AI engineer in the Netherlands and the founder of [VEPANDO](https://vepan
 
 | Project | Version | Released |
 |:--|:--|:--|
+| [openbluescout](https://github.com/LeonardSEO/openbluescout) | [v0.2.0](https://github.com/LeonardSEO/openbluescout/releases/tag/v0.2.0) | 2 Jan 2027 |
 | [homies](https://github.com/LeonardSEO/homies) | [v0.1.1](https://github.com/LeonardSEO/homies/releases/tag/v0.1.1) | 29 Dec 2026 |
 | [switchyard](https://github.com/LeonardSEO/switchyard) | [v0.4.3](https://github.com/LeonardSEO/switchyard/releases/tag/v0.4.3) | 26 Dec 2026 |
 | [github-viral-launch](https://github.com/LeonardSEO/github-viral-launch) | [v0.2.0](https://github.com/LeonardSEO/github-viral-launch/releases/tag/v0.2.0) | 26 Dec 2026 |
 | [liquid-glass-react](https://github.com/LeonardSEO/liquid-glass-react) | [v1.4.0](https://github.com/LeonardSEO/liquid-glass-react/releases/tag/v1.4.0) | 23 Dec 2026 |
-| [arrakit](https://github.com/LeonardSEO/arrakit) | [v0.4.0](https://github.com/LeonardSEO/arrakit/releases/tag/v0.4.0) | 21 Dec 2026 |
 
 ## GitHub activity
 
